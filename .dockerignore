@@ -1,0 +1,12 @@
+target/
+*.class
+*.jar
+*.log
+.idea/
+*.iml
+.mvn/
+mvnw
+mvnw.cmd
+node_modules/
+frontend/dist/
+frontend/node_modules/
